@@ -1,0 +1,44 @@
+
+15 25
+
+City_Hospital H
+Sector_A N
+Sector_B N
+Sector_C N
+Sector_D N
+Main_Market N
+Central_Mall N
+University N
+Tech_Park N
+North_Hospital H
+South_Hospital H
+Bus_Terminal N
+Railway_Station N
+City_Center N
+Industrial_Area N
+
+City_Hospital Sector_A 2.1
+Sector_A Sector_B 2.8
+Sector_B Sector_C 1.5
+Sector_C Sector_D 2.4
+Sector_D Main_Market 3.0
+Main_Market Central_Mall 1.7
+Central_Mall University 2.2
+University Tech_Park 1.4
+Tech_Park North_Hospital 3.2
+North_Hospital Bus_Terminal 2.5
+Bus_Terminal Railway_Station 2.0
+Railway_Station City_Center 1.8
+City_Center Industrial_Area 4.1
+Industrial_Area South_Hospital 3.5
+South_Hospital City_Hospital 5.0
+Sector_A University 3.6
+Sector_B Main_Market 2.9
+Sector_C University 3.1
+Sector_D Bus_Terminal 4.2
+Main_Market City_Center 2.6
+Central_Mall Railway_Station 3.8
+University North_Hospital 2.7
+Tech_Park City_Center 3.3
+Bus_Terminal South_Hospital 4.4
+City_Center South_Hospital 2.3
